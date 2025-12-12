@@ -1,0 +1,1001 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/"
+     xml:base="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:swrl="http://www.w3.org/2003/11/swrl#"
+     xmlns:swrla="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#"
+     xmlns:swrlb="http://www.w3.org/2003/11/swrlb#"
+     xmlns:untitled-ontology-5="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Annotation properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled -->
+
+    <owl:AnnotationProperty rdf:about="http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#генерирует -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#генерирует">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#дляВступленияВ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#дляВступленияВ">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетКатегорию -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетКатегорию">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетПрофиль -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетПрофиль">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#интегрируетсяС -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#интегрируетсяС">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#определяетРоль -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#определяетРоль">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отображаетсяВ -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отображаетсяВ">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отправляет -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отправляет">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#предназначенДля -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#предназначенДля">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#прикрепляет -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#прикрепляет">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#содержит -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#содержит">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#создает -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#создает">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#сохраняетДанныеО -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#сохраняетДанныеО">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#хранитДанные -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#хранитДанные">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topObjectProperty"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#API -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#API"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыСобытия -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыСобытия">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧленыСемьи -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧленыСемьи">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Интерфейс -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Интерфейс"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#КатегорияСобытия -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#КатегорияСобытия"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Медиафайл -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Медиафайл"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПовторяющеесяСобытие -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПовторяющеесяСобытие">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПользовательСПрофилем -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПользовательСПрофилем"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Приглашение -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Приглашение"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПрофильПользователя -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПрофильПользователя"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#РольПользователя -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#РольПользователя"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СемьяИлиГруппа -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СемьяИлиГруппа"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СомнительныйПользователь -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СомнительныйПользователь"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Уведомление -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Уведомление"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия1 -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия1">
+        <owl:equivalentClass>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+        <rdfs:subClassOf>
+            <owl:Class>
+                <owl:intersectionOf rdf:parseType="Collection">
+                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+                    <owl:Restriction>
+                        <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                        <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+                    </owl:Restriction>
+                </owl:intersectionOf>
+            </owl:Class>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+        <untitled-ontology-5:вступаетВ rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+        <untitled-ontology-5:вступаетВ rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Смирновы"/>
+        <untitled-ontology-5:имеетПрофиль rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановПрофиль"/>
+        <untitled-ontology-5:отправляет rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановУведомление1"/>
+        <untitled-ontology-5:создает rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановСобытие1"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановПрофиль -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановПрофиль">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПрофильПользователя"/>
+        <untitled-ontology-5:определяетРоль rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановРоль"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановРоль -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановРоль">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#РольПользователя"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановСобытие1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановСобытие1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+        <untitled-ontology-5:имеетКатегорию rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыКатегорияСобытия1"/>
+        <untitled-ontology-5:принадлежит rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+        <untitled-ontology-5:содержит rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧатСобытия"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановУведомление1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановУведомление1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Уведомление"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис"/>
+        <untitled-ontology-5:предназначенДля rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+        <untitled-ontology-5:хранитДанные rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СемьяИлиГруппа"/>
+        <owl:differentFrom rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Смирновы"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыКатегорияСобытия1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыКатегорияСобытия1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#КатегорияСобытия"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧатСобытия -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧатСобытия">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+        <untitled-ontology-5:позволяетОбщаться rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Смирновы -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Смирновы">
+        <rdf:type rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СемьяИлиГруппа"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // General axioms
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧленыСемьи"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыСобытия"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия1"/>
+    </owl:Class>
+    <owl:Class>
+        <owl:intersectionOf rdf:parseType="Collection">
+            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+            </owl:Restriction>
+        </owl:intersectionOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться"/>
+                <owl:hasValue rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Rules
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r1">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r2">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/e">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/c">
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Variable"/>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>MultipleFamilies</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#DifferentIndividualsAtom"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>MultipleRole</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетПрофиль"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p1"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#определяетРоль"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p1"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r1"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетПрофиль"/>
+                                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p2"/>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                <rdf:first>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#определяетРоль"/>
+                                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/p2"/>
+                                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r2"/>
+                                                    </rdf:Description>
+                                                </rdf:first>
+                                                <rdf:rest>
+                                                    <rdf:Description>
+                                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                                        <rdf:first>
+                                                            <rdf:Description>
+                                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                                <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual"/>
+                                                                <swrl:arguments rdf:parseType="Collection">
+                                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r1"/>
+                                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r2"/>
+                                                                </swrl:arguments>
+                                                            </rdf:Description>
+                                                        </rdf:first>
+                                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                                    </rdf:Description>
+                                                </rdf:rest>
+                                            </rdf:Description>
+                                        </rdf:rest>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/u"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r1"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/r2"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>EventMultiFamily</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/e"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/e"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/e"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual"/>
+                                                <swrl:arguments rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                                </swrl:arguments>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/e"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+    <rdf:Description>
+        <swrla:isRuleEnabled rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</swrla:isRuleEnabled>
+        <rdfs:comment></rdfs:comment>
+        <rdfs:label>ChatMultiFamily</rdfs:label>
+        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#Imp"/>
+        <swrl:body>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#ClassAtom"/>
+                        <swrl:classPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия"/>
+                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/c"/>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                        <rdf:first>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                                <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/c"/>
+                                <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                            </rdf:Description>
+                        </rdf:first>
+                        <rdf:rest>
+                            <rdf:Description>
+                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                <rdf:first>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#IndividualPropertyAtom"/>
+                                        <swrl:propertyPredicate rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит"/>
+                                        <swrl:argument1 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/c"/>
+                                        <swrl:argument2 rdf:resource="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                    </rdf:Description>
+                                </rdf:first>
+                                <rdf:rest>
+                                    <rdf:Description>
+                                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                                        <rdf:first>
+                                            <rdf:Description>
+                                                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                                                <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual"/>
+                                                <swrl:arguments rdf:parseType="Collection">
+                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                                                    <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                                                </swrl:arguments>
+                                            </rdf:Description>
+                                        </rdf:first>
+                                        <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                                    </rdf:Description>
+                                </rdf:rest>
+                            </rdf:Description>
+                        </rdf:rest>
+                    </rdf:Description>
+                </rdf:rest>
+            </rdf:Description>
+        </swrl:body>
+        <swrl:head>
+            <rdf:Description>
+                <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#AtomList"/>
+                <rdf:first>
+                    <rdf:Description>
+                        <rdf:type rdf:resource="http://www.w3.org/2003/11/swrl#BuiltinAtom"/>
+                        <swrl:builtin rdf:resource="http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select"/>
+                        <swrl:arguments rdf:parseType="Collection">
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/c"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f1"/>
+                            <rdf:Description rdf:about="http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/f2"/>
+                        </swrl:arguments>
+                    </rdf:Description>
+                </rdf:first>
+                <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+        </swrl:head>
+    </rdf:Description>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+

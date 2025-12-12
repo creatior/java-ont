@@ -1,0 +1,660 @@
+@prefix : <http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix swrl: <http://www.w3.org/2003/11/swrl#> .
+@prefix swrla: <http://swrl.stanford.edu/ontologies/3.3/swrla.owl#> .
+@prefix swrlb: <http://www.w3.org/2003/11/swrlb#> .
+@prefix untitled-ontology-5: <http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#> .
+@base <http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5/> .
+
+<http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://swrl.stanford.edu/ontologies/3.3/swrla.owl#isRuleEnabled
+swrla:isRuleEnabled rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#вступаетВ
+untitled-ontology-5:вступаетВ rdf:type owl:ObjectProperty ;
+                              rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#генерирует
+untitled-ontology-5:генерирует rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#дляВступленияВ
+untitled-ontology-5:дляВступленияВ rdf:type owl:ObjectProperty ;
+                                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетКатегорию
+untitled-ontology-5:имеетКатегорию rdf:type owl:ObjectProperty ;
+                                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#имеетПрофиль
+untitled-ontology-5:имеетПрофиль rdf:type owl:ObjectProperty ;
+                                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#интегрируетсяС
+untitled-ontology-5:интегрируетсяС rdf:type owl:ObjectProperty ;
+                                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#определяетРоль
+untitled-ontology-5:определяетРоль rdf:type owl:ObjectProperty ;
+                                   rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отображаетсяВ
+untitled-ontology-5:отображаетсяВ rdf:type owl:ObjectProperty ;
+                                  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#отправляет
+untitled-ontology-5:отправляет rdf:type owl:ObjectProperty ;
+                               rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#позволяетОбщаться
+untitled-ontology-5:позволяетОбщаться rdf:type owl:ObjectProperty ;
+                                      rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#предназначенДля
+untitled-ontology-5:предназначенДля rdf:type owl:ObjectProperty ;
+                                    rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#прикрепляет
+untitled-ontology-5:прикрепляет rdf:type owl:ObjectProperty ;
+                                rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#принадлежит
+untitled-ontology-5:принадлежит rdf:type owl:ObjectProperty ;
+                                rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#содержит
+untitled-ontology-5:содержит rdf:type owl:ObjectProperty ;
+                             rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#создает
+untitled-ontology-5:создает rdf:type owl:ObjectProperty ;
+                            rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#сохраняетДанныеО
+untitled-ontology-5:сохраняетДанныеО rdf:type owl:ObjectProperty ;
+                                     rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#хранитДанные
+untitled-ontology-5:хранитДанные rdf:type owl:ObjectProperty ;
+                                 rdfs:subPropertyOf owl:topObjectProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#API
+untitled-ontology-5:API rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных
+untitled-ontology-5:БазаДанных rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис
+untitled-ontology-5:ВебСервис rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыСобытия
+untitled-ontology-5:ИвановыСобытия rdf:type owl:Class ;
+                                   owl:equivalentClass [ owl:intersectionOf ( untitled-ontology-5:Событие
+                                                                              [ rdf:type owl:Restriction ;
+                                                                                owl:onProperty untitled-ontology-5:принадлежит ;
+                                                                                owl:hasValue untitled-ontology-5:Ивановы
+                                                                              ]
+                                                                            ) ;
+                                                         rdf:type owl:Class
+                                                       ] ;
+                                   rdfs:subClassOf untitled-ontology-5:Событие ,
+                                                   [ owl:intersectionOf ( untitled-ontology-5:Событие
+                                                                          [ rdf:type owl:Restriction ;
+                                                                            owl:onProperty untitled-ontology-5:принадлежит ;
+                                                                            owl:hasValue untitled-ontology-5:Ивановы
+                                                                          ]
+                                                                        ) ;
+                                                     rdf:type owl:Class
+                                                   ] ,
+                                                   [ rdf:type owl:Restriction ;
+                                                     owl:onProperty untitled-ontology-5:принадлежит ;
+                                                     owl:hasValue untitled-ontology-5:Ивановы
+                                                   ] .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧленыСемьи
+untitled-ontology-5:ИвановыЧленыСемьи rdf:type owl:Class ;
+                                      owl:equivalentClass [ owl:intersectionOf ( untitled-ontology-5:Пользователь
+                                                                                 [ rdf:type owl:Restriction ;
+                                                                                   owl:onProperty untitled-ontology-5:вступаетВ ;
+                                                                                   owl:hasValue untitled-ontology-5:Ивановы
+                                                                                 ]
+                                                                               ) ;
+                                                            rdf:type owl:Class
+                                                          ] ;
+                                      rdfs:subClassOf untitled-ontology-5:Пользователь ,
+                                                      [ owl:intersectionOf ( untitled-ontology-5:Пользователь
+                                                                             [ rdf:type owl:Restriction ;
+                                                                               owl:onProperty untitled-ontology-5:вступаетВ ;
+                                                                               owl:hasValue untitled-ontology-5:Ивановы
+                                                                             ]
+                                                                           ) ;
+                                                        rdf:type owl:Class
+                                                      ] ,
+                                                      [ rdf:type owl:Restriction ;
+                                                        owl:onProperty untitled-ontology-5:вступаетВ ;
+                                                        owl:hasValue untitled-ontology-5:Ивановы
+                                                      ] .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Интерфейс
+untitled-ontology-5:Интерфейс rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#КатегорияСобытия
+untitled-ontology-5:КатегорияСобытия rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Медиафайл
+untitled-ontology-5:Медиафайл rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПовторяющеесяСобытие
+untitled-ontology-5:ПовторяющеесяСобытие rdf:type owl:Class ;
+                                         rdfs:subClassOf untitled-ontology-5:Событие .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Пользователь
+untitled-ontology-5:Пользователь rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПользовательСПрофилем
+untitled-ontology-5:ПользовательСПрофилем rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Приглашение
+untitled-ontology-5:Приглашение rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ПрофильПользователя
+untitled-ontology-5:ПрофильПользователя rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#РольПользователя
+untitled-ontology-5:РольПользователя rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СемьяИлиГруппа
+untitled-ontology-5:СемьяИлиГруппа rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Событие
+untitled-ontology-5:Событие rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#СомнительныйПользователь
+untitled-ontology-5:СомнительныйПользователь rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Уведомление
+untitled-ontology-5:Уведомление rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия
+untitled-ontology-5:ЧатСобытия rdf:type owl:Class .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ЧатСобытия1
+untitled-ontology-5:ЧатСобытия1 rdf:type owl:Class ;
+                                owl:equivalentClass [ owl:intersectionOf ( untitled-ontology-5:ЧатСобытия
+                                                                           [ rdf:type owl:Restriction ;
+                                                                             owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                                                                             owl:hasValue untitled-ontology-5:АндрейИванов
+                                                                           ]
+                                                                         ) ;
+                                                      rdf:type owl:Class
+                                                    ] ;
+                                rdfs:subClassOf untitled-ontology-5:ЧатСобытия ,
+                                                [ owl:intersectionOf ( untitled-ontology-5:ЧатСобытия
+                                                                       [ rdf:type owl:Restriction ;
+                                                                         owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                                                                         owl:hasValue untitled-ontology-5:АндрейИванов
+                                                                       ]
+                                                                     ) ;
+                                                  rdf:type owl:Class
+                                                ] ,
+                                                [ rdf:type owl:Restriction ;
+                                                  owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                                                  owl:hasValue untitled-ontology-5:АндрейИванов
+                                                ] .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИванов
+untitled-ontology-5:АндрейИванов rdf:type owl:NamedIndividual ,
+                                          untitled-ontology-5:Пользователь ;
+                                 untitled-ontology-5:вступаетВ untitled-ontology-5:Ивановы ;
+                                 untitled-ontology-5:имеетПрофиль untitled-ontology-5:АндрейИвановПрофиль ;
+                                 untitled-ontology-5:отправляет untitled-ontology-5:АндрейИвановУведомление1 ;
+                                 untitled-ontology-5:создает untitled-ontology-5:АндрейИвановСобытие1 .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановПрофиль
+untitled-ontology-5:АндрейИвановПрофиль rdf:type owl:NamedIndividual ,
+                                                 untitled-ontology-5:ПрофильПользователя ;
+                                        untitled-ontology-5:определяетРоль untitled-ontology-5:АндрейИвановРоль .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановРоль
+untitled-ontology-5:АндрейИвановРоль rdf:type owl:NamedIndividual ,
+                                              untitled-ontology-5:РольПользователя .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановСобытие1
+untitled-ontology-5:АндрейИвановСобытие1 rdf:type owl:NamedIndividual ,
+                                                  untitled-ontology-5:Событие ;
+                                         untitled-ontology-5:имеетКатегорию untitled-ontology-5:ИвановыКатегорияСобытия1 ;
+                                         untitled-ontology-5:принадлежит untitled-ontology-5:Ивановы ;
+                                         untitled-ontology-5:содержит untitled-ontology-5:ИвановыЧатСобытия .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#АндрейИвановУведомление1
+untitled-ontology-5:АндрейИвановУведомление1 rdf:type owl:NamedIndividual ,
+                                                      untitled-ontology-5:Уведомление .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#БазаДанных
+untitled-ontology-5:БазаДанных rdf:type owl:NamedIndividual ,
+                                        untitled-ontology-5:БазаДанных .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ВебСервис
+untitled-ontology-5:ВебСервис rdf:type owl:NamedIndividual ,
+                                       untitled-ontology-5:ВебСервис ;
+                              untitled-ontology-5:предназначенДля untitled-ontology-5:АндрейИванов ;
+                              untitled-ontology-5:хранитДанные untitled-ontology-5:БазаДанных .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Ивановы
+untitled-ontology-5:Ивановы rdf:type owl:NamedIndividual ,
+                                     untitled-ontology-5:СемьяИлиГруппа ;
+                            owl:differentFrom untitled-ontology-5:Смирновы .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыКатегорияСобытия1
+untitled-ontology-5:ИвановыКатегорияСобытия1 rdf:type owl:NamedIndividual ,
+                                                      untitled-ontology-5:КатегорияСобытия .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ИвановыЧатСобытия
+untitled-ontology-5:ИвановыЧатСобытия rdf:type owl:NamedIndividual ,
+                                               untitled-ontology-5:ЧатСобытия ;
+                                      untitled-ontology-5:позволяетОбщаться untitled-ontology-5:АндрейИванов .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#ОлегИванов
+untitled-ontology-5:ОлегИванов rdf:type owl:NamedIndividual ;
+                               untitled-ontology-5:вступаетВ untitled-ontology-5:Ивановы .
+
+
+###  http://www.semanticweb.org/varte/ontologies/2025/10/untitled-ontology-5#Смирновы
+untitled-ontology-5:Смирновы rdf:type owl:NamedIndividual ,
+                                      untitled-ontology-5:СемьяИлиГруппа .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ owl:intersectionOf ( untitled-ontology-5:Пользователь
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:вступаетВ ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:ИвановыЧленыСемьи
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:Пользователь
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:вступаетВ ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:Пользователь
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:Пользователь
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:вступаетВ ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty untitled-ontology-5:вступаетВ ;
+                    owl:hasValue untitled-ontology-5:Ивановы
+                  ]
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:Событие
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:принадлежит ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:ИвановыСобытия
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:Событие
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:принадлежит ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:Событие
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:Событие
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:принадлежит ;
+                         owl:hasValue untitled-ontology-5:Ивановы
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty untitled-ontology-5:принадлежит ;
+                    owl:hasValue untitled-ontology-5:Ивановы
+                  ]
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:ЧатСобытия
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                         owl:hasValue untitled-ontology-5:АндрейИванов
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:ЧатСобытия
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:ЧатСобытия
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                         owl:hasValue untitled-ontology-5:АндрейИванов
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf untitled-ontology-5:ЧатСобытия1
+] .
+
+
+[ owl:intersectionOf ( untitled-ontology-5:ЧатСобытия
+                       [ rdf:type owl:Restriction ;
+                         owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                         owl:hasValue untitled-ontology-5:АндрейИванов
+                       ]
+                     ) ;
+  rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+                    owl:onProperty untitled-ontology-5:позволяетОбщаться ;
+                    owl:hasValue untitled-ontology-5:АндрейИванов
+                  ]
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+:u rdf:type swrl:Variable .
+
+:f1 rdf:type swrl:Variable .
+
+:f2 rdf:type swrl:Variable .
+
+:p1 rdf:type swrl:Variable .
+
+:r1 rdf:type swrl:Variable .
+
+:p2 rdf:type swrl:Variable .
+
+:r2 rdf:type swrl:Variable .
+
+:e rdf:type swrl:Variable .
+
+:c rdf:type swrl:Variable .
+
+[ swrla:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "ChatMultiFamily" ;
+   rdf:type swrl:Imp ;
+   swrl:body [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate untitled-ontology-5:ЧатСобытия ;
+                           swrl:argument1 :c
+                         ] ;
+               rdf:rest [ rdf:type swrl:AtomList ;
+                          rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                      swrl:propertyPredicate untitled-ontology-5:принадлежит ;
+                                      swrl:argument1 :c ;
+                                      swrl:argument2 :f1
+                                    ] ;
+                          rdf:rest [ rdf:type swrl:AtomList ;
+                                     rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                 swrl:propertyPredicate untitled-ontology-5:принадлежит ;
+                                                 swrl:argument1 :c ;
+                                                 swrl:argument2 :f2
+                                               ] ;
+                                     rdf:rest [ rdf:type swrl:AtomList ;
+                                                rdf:first [ rdf:type swrl:BuiltinAtom ;
+                                                            swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual> ;
+                                                            swrl:arguments ( :f1
+                                                                             :f2
+                                                                           )
+                                                          ] ;
+                                                rdf:rest rdf:nil
+                                              ]
+                                   ]
+                        ]
+             ] ;
+   swrl:head [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:BuiltinAtom ;
+                           swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select> ;
+                           swrl:arguments ( :c
+                                            :f1
+                                            :f2
+                                          )
+                         ] ;
+               rdf:rest rdf:nil
+             ]
+ ] .
+
+[ swrla:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "MultipleFamilies" ;
+   rdf:type swrl:Imp ;
+   swrl:body [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate untitled-ontology-5:Пользователь ;
+                           swrl:argument1 :u
+                         ] ;
+               rdf:rest [ rdf:type swrl:AtomList ;
+                          rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                      swrl:propertyPredicate untitled-ontology-5:вступаетВ ;
+                                      swrl:argument1 :u ;
+                                      swrl:argument2 :f1
+                                    ] ;
+                          rdf:rest [ rdf:type swrl:AtomList ;
+                                     rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                 swrl:propertyPredicate untitled-ontology-5:вступаетВ ;
+                                                 swrl:argument1 :u ;
+                                                 swrl:argument2 :f2
+                                               ] ;
+                                     rdf:rest [ rdf:type swrl:AtomList ;
+                                                rdf:first [ rdf:type swrl:DifferentIndividualsAtom ;
+                                                            swrl:argument1 :f1 ;
+                                                            swrl:argument2 :f2
+                                                          ] ;
+                                                rdf:rest rdf:nil
+                                              ]
+                                   ]
+                        ]
+             ] ;
+   swrl:head [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:BuiltinAtom ;
+                           swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select> ;
+                           swrl:arguments ( :u
+                                          )
+                         ] ;
+               rdf:rest rdf:nil
+             ]
+ ] .
+
+[ swrla:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "MultipleRole" ;
+   rdf:type swrl:Imp ;
+   swrl:body [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate untitled-ontology-5:Пользователь ;
+                           swrl:argument1 :u
+                         ] ;
+               rdf:rest [ rdf:type swrl:AtomList ;
+                          rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                      swrl:propertyPredicate untitled-ontology-5:имеетПрофиль ;
+                                      swrl:argument1 :u ;
+                                      swrl:argument2 :p1
+                                    ] ;
+                          rdf:rest [ rdf:type swrl:AtomList ;
+                                     rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                 swrl:propertyPredicate untitled-ontology-5:определяетРоль ;
+                                                 swrl:argument1 :p1 ;
+                                                 swrl:argument2 :r1
+                                               ] ;
+                                     rdf:rest [ rdf:type swrl:AtomList ;
+                                                rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                            swrl:propertyPredicate untitled-ontology-5:имеетПрофиль ;
+                                                            swrl:argument1 :u ;
+                                                            swrl:argument2 :p2
+                                                          ] ;
+                                                rdf:rest [ rdf:type swrl:AtomList ;
+                                                           rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                                       swrl:propertyPredicate untitled-ontology-5:определяетРоль ;
+                                                                       swrl:argument1 :p2 ;
+                                                                       swrl:argument2 :r2
+                                                                     ] ;
+                                                           rdf:rest [ rdf:type swrl:AtomList ;
+                                                                      rdf:first [ rdf:type swrl:BuiltinAtom ;
+                                                                                  swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual> ;
+                                                                                  swrl:arguments ( :r1
+                                                                                                   :r2
+                                                                                                 )
+                                                                                ] ;
+                                                                      rdf:rest rdf:nil
+                                                                    ]
+                                                         ]
+                                              ]
+                                   ]
+                        ]
+             ] ;
+   swrl:head [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:BuiltinAtom ;
+                           swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select> ;
+                           swrl:arguments ( :u
+                                            :r1
+                                            :r2
+                                          )
+                         ] ;
+               rdf:rest rdf:nil
+             ]
+ ] .
+
+[ swrla:isRuleEnabled "true"^^xsd:boolean ;
+   rdfs:comment "" ;
+   rdfs:label "EventMultiFamily" ;
+   rdf:type swrl:Imp ;
+   swrl:body [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:ClassAtom ;
+                           swrl:classPredicate untitled-ontology-5:Событие ;
+                           swrl:argument1 :e
+                         ] ;
+               rdf:rest [ rdf:type swrl:AtomList ;
+                          rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                      swrl:propertyPredicate untitled-ontology-5:принадлежит ;
+                                      swrl:argument1 :e ;
+                                      swrl:argument2 :f1
+                                    ] ;
+                          rdf:rest [ rdf:type swrl:AtomList ;
+                                     rdf:first [ rdf:type swrl:IndividualPropertyAtom ;
+                                                 swrl:propertyPredicate untitled-ontology-5:принадлежит ;
+                                                 swrl:argument1 :e ;
+                                                 swrl:argument2 :f2
+                                               ] ;
+                                     rdf:rest [ rdf:type swrl:AtomList ;
+                                                rdf:first [ rdf:type swrl:BuiltinAtom ;
+                                                            swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#notEqual> ;
+                                                            swrl:arguments ( :f1
+                                                                             :f2
+                                                                           )
+                                                          ] ;
+                                                rdf:rest rdf:nil
+                                              ]
+                                   ]
+                        ]
+             ] ;
+   swrl:head [ rdf:type swrl:AtomList ;
+               rdf:first [ rdf:type swrl:BuiltinAtom ;
+                           swrl:builtin <http://sqwrl.stanford.edu/ontologies/built-ins/3.4/sqwrl.owl#select> ;
+                           swrl:arguments ( :e
+                                            :f1
+                                            :f2
+                                          )
+                         ] ;
+               rdf:rest rdf:nil
+             ]
+ ] .
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi
